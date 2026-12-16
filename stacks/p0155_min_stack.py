@@ -1,3 +1,17 @@
+"""
+id: 155
+title: Min Stack
+difficulty: Medium
+pattern: stacks
+date: 2026-12-14
+result: solved
+hints: 0
+minutes:
+mistake:
+reviews:
+next_review: 2026-12-21
+"""
+
 class MinStack:
 
     def __init__(self):
@@ -43,3 +57,12 @@ if __name__ == '__main__':
     obj.pop()
     param_3 = obj.top()
     param_4 = obj.getMin()
+
+
+def test_examples():
+    s = MinStack()
+    s.push(-2); s.push(0); s.push(-3)
+    assert s.getMin() == -3
+    s.pop()
+    assert s.top() == 0
+    assert s.getMin() == -2

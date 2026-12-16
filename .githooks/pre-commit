@@ -1,0 +1,8 @@
+#!/bin/sh
+# Blocks empty/unfinished problem files and failing tests, schedules reviews, refreshes PROGRESS.md.
+PY=$(command -v python || command -v python3 || command -v py)
+if [ -z "$PY" ]; then
+  echo "pre-commit: python not found, skipping DSA checks"
+  exit 0
+fi
+"$PY" automations/check.py --staged

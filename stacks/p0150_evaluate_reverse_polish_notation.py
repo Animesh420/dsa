@@ -1,3 +1,17 @@
+"""
+id: 150
+title: Evaluate Reverse Polish Notation
+difficulty: Medium
+pattern: stacks
+date: 2026-12-14
+result: solved
+hints: 0
+minutes:
+mistake:
+reviews:
+next_review: 2026-12-21
+"""
+
 # Problem
 # https://leetcode.com/problems/evaluate-reverse-polish-notation/
 
@@ -37,3 +51,10 @@ if __name__ == '__main__':
     tokens = ["10","6","9","3","+","-11","*","/","*","17","+","5","+"]
     out = so.evalRPN(tokens)
     print(out)
+
+
+def test_examples():
+    s = Solution()
+    assert s.evalRPN(["2", "1", "+", "3", "*"]) == 9
+    assert s.evalRPN(["4", "13", "5", "/", "+"]) == 6
+    assert s.evalRPN(["10", "6", "9", "3", "+", "-11", "*", "/", "*", "17", "+", "5", "+"]) == 22

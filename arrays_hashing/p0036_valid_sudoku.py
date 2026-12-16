@@ -1,3 +1,17 @@
+"""
+id: 36
+title: Valid Sudoku
+difficulty: Medium
+pattern: arrays_hashing
+date: 2026-12-14
+result: solved
+hints: 0
+minutes:
+mistake:
+reviews:
+next_review: 2026-12-21
+"""
+
 from typing import List
 
 

@@ -1,7 +1,9 @@
+import os
+
 import requests
 
 # === CONFIG ===
-SESSION_COOKIE = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9"  # ← Replace this!
+SESSION_COOKIE = os.environ.get("LEETCODE_SESSION", "")  # set in your shell or .env; never commit it
 LIST_ID = "wojmeu4s"  # ← From your URL: leetcode.com/problem-list/wojmeu4s/
 PROBLEM_IDS = [70, 198, 53, 62, 64, 221, 322, 416, 121, 309, 516, 312, 300, 1143, 139]
 

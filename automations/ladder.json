@@ -1,0 +1,445 @@
+{
+  "note": "8-week ladder to the 14 Feb readiness gate. Edit freely; new.py and progress.py read this.",
+  "weeks": [
+    {
+      "week": 1,
+      "start": "2026-12-07",
+      "pattern": "binary_search",
+      "problems": [
+        {
+          "id": 33,
+          "title": "Search in Rotated Sorted Array",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 153,
+          "title": "Find Minimum in Rotated Sorted Array",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 162,
+          "title": "Find Peak Element",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 981,
+          "title": "Time Based Key-Value Store",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 875,
+          "title": "Koko Eating Bananas",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 1011,
+          "title": "Capacity To Ship Packages Within D Days",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 1283,
+          "title": "Find the Smallest Divisor Given a Threshold",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 1482,
+          "title": "Minimum Number of Days to Make m Bouquets",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 2226,
+          "title": "Maximum Candies Allocated to K Children",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 1552,
+          "title": "Magnetic Force Between Two Balls",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 410,
+          "title": "Split Array Largest Sum",
+          "difficulty": "Hard"
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "start": "2026-12-14",
+      "pattern": "stacks",
+      "problems": [
+        {
+          "id": 155,
+          "title": "Min Stack",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 150,
+          "title": "Evaluate Reverse Polish Notation",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 394,
+          "title": "Decode String",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 735,
+          "title": "Asteroid Collision",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 739,
+          "title": "Daily Temperatures",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 901,
+          "title": "Online Stock Span",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 503,
+          "title": "Next Greater Element II",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 853,
+          "title": "Car Fleet",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 402,
+          "title": "Remove K Digits",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 907,
+          "title": "Sum of Subarray Minimums",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 84,
+          "title": "Largest Rectangle in Histogram",
+          "difficulty": "Hard"
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "start": "2026-12-21",
+      "pattern": "trees",
+      "problems": [
+        {
+          "id": 102,
+          "title": "Binary Tree Level Order Traversal",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 199,
+          "title": "Binary Tree Right Side View",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 1448,
+          "title": "Count Good Nodes in Binary Tree",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 98,
+          "title": "Validate Binary Search Tree",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 230,
+          "title": "Kth Smallest Element in a BST",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 235,
+          "title": "Lowest Common Ancestor of a Binary Search Tree",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 236,
+          "title": "Lowest Common Ancestor of a Binary Tree",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 105,
+          "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 113,
+          "title": "Path Sum II",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 437,
+          "title": "Path Sum III",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 124,
+          "title": "Binary Tree Maximum Path Sum",
+          "difficulty": "Hard"
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "start": "2026-12-28",
+      "pattern": "graphs",
+      "problems": [
+        {
+          "id": 200,
+          "title": "Number of Islands",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 695,
+          "title": "Max Area of Island",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 133,
+          "title": "Clone Graph",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 994,
+          "title": "Rotting Oranges",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 417,
+          "title": "Pacific Atlantic Water Flow",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 130,
+          "title": "Surrounded Regions",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 207,
+          "title": "Course Schedule",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 210,
+          "title": "Course Schedule II",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 684,
+          "title": "Redundant Connection",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 743,
+          "title": "Network Delay Time",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 778,
+          "title": "Swim in Rising Water",
+          "difficulty": "Hard"
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "start": "2027-01-04",
+      "pattern": "heap_intervals",
+      "problems": [
+        {
+          "id": 215,
+          "title": "Kth Largest Element in an Array",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 347,
+          "title": "Top K Frequent Elements",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 973,
+          "title": "K Closest Points to Origin",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 621,
+          "title": "Task Scheduler",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 1834,
+          "title": "Single-Threaded CPU",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 56,
+          "title": "Merge Intervals",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 57,
+          "title": "Insert Interval",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 435,
+          "title": "Non-overlapping Intervals",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 1094,
+          "title": "Car Pooling",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 146,
+          "title": "LRU Cache",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 1851,
+          "title": "Minimum Interval to Include Each Query",
+          "difficulty": "Hard"
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "start": "2027-01-11",
+      "pattern": "dp_1d",
+      "problems": [
+        {
+          "id": 198,
+          "title": "House Robber",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 213,
+          "title": "House Robber II",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 322,
+          "title": "Coin Change",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 518,
+          "title": "Coin Change II",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 416,
+          "title": "Partition Equal Subset Sum",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 494,
+          "title": "Target Sum",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 139,
+          "title": "Word Break",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 91,
+          "title": "Decode Ways",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 300,
+          "title": "Longest Increasing Subsequence",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 309,
+          "title": "Best Time to Buy and Sell Stock with Cooldown",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 123,
+          "title": "Best Time to Buy and Sell Stock III",
+          "difficulty": "Hard"
+        }
+      ]
+    },
+    {
+      "week": 7,
+      "start": "2027-01-18",
+      "pattern": "dp_2d",
+      "problems": [
+        {
+          "id": 62,
+          "title": "Unique Paths",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 64,
+          "title": "Minimum Path Sum",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 221,
+          "title": "Maximal Square",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 1143,
+          "title": "Longest Common Subsequence",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 1035,
+          "title": "Uncrossed Lines",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 712,
+          "title": "Minimum ASCII Delete Sum for Two Strings",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 72,
+          "title": "Edit Distance",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 5,
+          "title": "Longest Palindromic Substring",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 516,
+          "title": "Longest Palindromic Subsequence",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 97,
+          "title": "Interleaving String",
+          "difficulty": "Medium"
+        },
+        {
+          "id": 10,
+          "title": "Regular Expression Matching",
+          "difficulty": "Hard"
+        }
+      ]
+    },
+    {
+      "week": 8,
+      "start": "2027-01-25",
+      "pattern": "mixed_timed",
+      "problems": []
+    }
+  ]
+}

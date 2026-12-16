@@ -1,3 +1,17 @@
+"""
+id: 1209
+title: Remove All Adjacent Duplicates in String II
+difficulty: Medium
+pattern: stacks
+date: 2026-12-14
+result: solved
+hints: 0
+minutes:
+mistake:
+reviews:
+next_review: 2026-12-21
+"""
+
 class Solution:
     def removeDuplicates(self, s: str, k: int) -> str:
 
@@ -27,3 +41,10 @@ if __name__ == '__main__':
     k = 4
     out = so.removeDuplicates(s, k)
     print(out)
+
+
+def test_examples():
+    s = Solution()
+    assert s.removeDuplicates("abcd", 2) == "abcd"
+    assert s.removeDuplicates("deeedbbcccbdaa", 3) == "aa"
+    assert s.removeDuplicates("pbbcggttciiippooaais", 2) == "ps"
